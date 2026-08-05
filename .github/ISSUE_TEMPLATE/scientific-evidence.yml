@@ -1,0 +1,34 @@
+name: Scientific evidence
+description: Add or review evidence for an ecological/agricultural claim
+title: "[Evidence]: "
+labels: ["needs-evidence"]
+body:
+  - type: textarea
+    id: claim
+    attributes:
+      label: Claim
+      description: State the exact relationship or claim.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: DOI, paper title, government/university publication, or other traceable source.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context
+      description: Geography, climate, soil, species/variety and management conditions.
+  - type: textarea
+    id: findings
+    attributes:
+      label: Findings and limitations
+      description: Include effect size/uncertainty where available and any limitations.
+  - type: textarea
+    id: conflict
+    attributes:
+      label: Contradictory evidence
+      description: Note known conflicting or no-effect evidence.

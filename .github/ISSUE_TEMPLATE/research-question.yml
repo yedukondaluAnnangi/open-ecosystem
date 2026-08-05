@@ -1,0 +1,25 @@
+name: Research question
+description: Propose a scientific question that the project needs to resolve
+title: "[Research]: "
+labels: ["research-question"]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Question
+    validations:
+      required: true
+  - type: textarea
+    id: importance
+    attributes:
+      label: Why it matters
+    validations:
+      required: true
+  - type: textarea
+    id: known
+    attributes:
+      label: What is already known?
+  - type: textarea
+    id: expertise
+    attributes:
+      label: Useful expertise or datasets

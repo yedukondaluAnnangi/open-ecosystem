@@ -1,0 +1,30 @@
+name: Field observation
+description: Document a real-world observation without claiming universal causation
+title: "[Field observation]: "
+labels: ["field-observation", "needs-validation"]
+body:
+  - type: textarea
+    id: observation
+    attributes:
+      label: What was observed?
+    validations:
+      required: true
+  - type: textarea
+    id: location
+    attributes:
+      label: Approximate ecological/geographic context
+      description: Do not publish private farm coordinates without permission.
+  - type: textarea
+    id: conditions
+    attributes:
+      label: Conditions
+      description: Soil, weather, water, season, management and species/variety if known.
+  - type: textarea
+    id: method
+    attributes:
+      label: How was it measured or observed?
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Supporting records
+      description: Photos, measurements, logs or other non-sensitive records.
